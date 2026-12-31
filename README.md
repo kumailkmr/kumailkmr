@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="kumail-kmr-toolkit.png" width="100%" alt="Kumail Kmr • Full-stack Web and Mobile Developer" />
+  <img src="Kumail-Kmr-toolkit.png" width="100%" alt="Kumail Kmr • Full-stack Web and Mobile Developer" />
 </p>
 
 ## Freelance Web & Mobile Development
