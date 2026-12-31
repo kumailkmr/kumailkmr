@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./kumail-kmr-preview.gif" width="100%" alt="Kumail Kmr • Full-stack web and mobile developer from Kashmir, India" />
+  <img src=".Kumail-Kmr-Preview.gif" width="100%" alt="Kumail Kmr • Full-stack web and mobile developer from Kashmir, India" />
 </p>
 
 <p align="center">
