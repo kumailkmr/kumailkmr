@@ -1,75 +1,232 @@
 <p align="center">
-  <img src="Kumail-Kmr-Preview.gif" width="100%" alt="Kumail Kmr • Full-stack web and mobile developer from Kashmir, India" />
+  <img src="./kumail-kmr-toolkit.png" width="100%" alt="Kumail Kmr • Full-stack Web and Mobile Developer" />
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/kumail-kmr-/"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
-  <a href="https://x.com/KumailKmr"><strong>X</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.instagram.com/kumail.kmr/"><strong>Instagram</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.facebook.com/kumail.kmr25"><strong>Facebook</strong></a>
-</p>
+## Freelance Web & Mobile Development
 
-I’m **Kumail Kmr**, a developer based in Kashmir, India. I build websites and dashboards with **Next.js and TypeScript**, and mobile apps with **Flutter and Dart**.
+I’m **Kumail Kmr**, a full-stack developer based in Kashmir, India (UTC+5:30). I’m available for remote freelance work worldwide.
 
-I’m drawn to the moments when a connection drops. If you send a message from a patchy network in the mountains, I want you to know whether it’s waiting, sent or delivered. That’s why I’m learning more about offline storage, real-time updates and retries.
+- **For founders** — I can turn your first set of screens into a working web or mobile app, including sign-in, payments and an admin dashboard.
 
-## My toolkit
+- **For CTOs and engineering teams** — I can take on a feature or fix a bug in your existing codebase. If a customer pays but their account stays locked, I can trace the payment event through the backend, fix the access check and add a regression test.
 
-| Area | Tools |
-| :--- | :--- |
-| **Web** | HTML, CSS, JavaScript, TypeScript, React.js, Next.js |
-| **UI & motion** | Figma, Tailwind CSS, shadcn/ui, Framer Motion |
-| **Mobile** | Flutter, Dart, SQLite, Drift |
-| **Backend** | Node.js, Express, REST APIs, webhooks |
-| **Data** | PostgreSQL, Prisma, Supabase |
-| **Workflow** | Git, GitHub, VS Code, Postman |
+**[Discuss your product on LinkedIn](https://www.linkedin.com/in/kumail-kmr-/)**
 
-## What I’m learning
+Send a short brief, a screenshot or a bug report and your target date.
 
-<details open>
-<summary><strong>Real-time web and mobile apps</strong></summary>
+---
 
-- **Chat and presence** — WebSockets, Socket.IO and Supabase Realtime for live updates and reconnecting after a network drop.
-- **In-app voice and video calls** — WebRTC for media and Socket.IO for call signaling.
-- **Email and SMS** — Resend for email, Twilio and MSG91 for one-time passwords, plus DLT registration, sender IDs and SMS templates in India.
+## What I Can Help With
+
+### Web Development
+
+I build customer portals, marketing websites and admin dashboards with Next.js, React and TypeScript. I use JavaScript, HTML and CSS for responsive layouts and forms.
+
+`HTML5` `CSS3` `JavaScript` `TypeScript` `React.js` `Next.js`
+
+### UI Design & Interaction
+
+I turn Figma designs into reusable components with Tailwind CSS and shadcn/ui, including loading, error and empty states.
+
+For interactive interfaces, I can add animation with Framer Motion and 3D views with Three.js and React Three Fiber.
+
+`Figma` `Tailwind CSS` `shadcn/ui` `Framer Motion` `Three.js` `React Three Fiber`
+
+### Mobile Development & Styling
+
+I use Flutter and Dart to build screens with Material 3 and Cupertino widgets, adapting layouts for phones and tablets.
+
+I use `ThemeData`, `ColorScheme` and `TextTheme` to keep colors and typography consistent across light and dark modes.
+
+For offline storage, I use Drift with SQLite.
+
+`Flutter` `Dart` `Material 3` `Cupertino` `Android` `iOS` `SQLite` `Drift`
+
+### Backend Development & Databases
+
+I build REST APIs with Node.js and Express, including authentication, permissions and webhooks.
+
+My database tools include PostgreSQL, Prisma, MongoDB and Redis. I pay particular attention to what happens when a request times out or arrives twice.
+
+`Node.js` `Express.js` `PostgreSQL` `MongoDB` `Prisma` `Redis` `REST APIs`
+
+---
+
+## Infrastructure & Integrations
+
+<details>
+<summary><strong>☁️ Cloud Services, Hosting & Deployment</strong></summary>
+
+<br>
+
+### Backend Platforms
+
+- Supabase
+- Firebase
+- Appwrite
+- AWS Amplify
+- Authentication and authorization
+- Cloud storage
+- Serverless functions
+
+### Cloudflare
+
+- DNS management
+- CDN and edge caching
+- SSL/TLS
+- Load balancing
+- Web Application Firewall (WAF)
+- DDoS protection
+- Cloudflare Turnstile
+- Cloudflare Workers
+- Cloudflare Pages
+- R2 Object Storage
+- D1 Database
+- Workers KV
+- Queues
+
+### DevOps & Deployment
+
+- Linux and Ubuntu
+- VPS configuration
+- Docker
+- NGINX
+- Vercel
+- Git and GitHub
+- CI/CD with GitHub Actions
+- Monitoring with Prometheus and Grafana
 
 </details>
 
 <details>
-<summary><strong>Payments and in-app purchases</strong></summary>
+<summary><strong>⚡ Real-Time Applications & Communication</strong></summary>
 
-- **Web checkout** — Razorpay and Stripe, payment verification and handling duplicate webhook events.
-- **Android and iOS** — Google Play Billing and Apple In-App Purchase (IAP) with StoreKit, purchase verification and restoring access.
+<br>
+
+### Real-Time Systems
+
+- WebSockets
+- Socket.IO
+- Supabase Realtime
+- Live dashboards
+- Real-time messaging
+- Online presence
+- Connection recovery
+- Real-time notifications
+
+### Voice & Video Communication
+
+- WebRTC
+- In-app voice calling
+- In-app video calling
+- Call signaling
+
+### Email & SMS
+
+- Resend
+- Twilio
+- MSG91
+- Email verification
+- OTP authentication
+- Transactional emails
+- DLT registration support
+- SMS sender IDs and templates
 
 </details>
 
 <details>
-<summary><strong>3D interfaces, databases and app platforms</strong></summary>
+<summary><strong>💳 Payments, Subscriptions & In-App Purchases</strong></summary>
 
-- **Interactive 3D** — Three.js and React Three Fiber for interactive scenes on the web.
-- **Databases and caching** — MongoDB for documents, PostgreSQL for relational data and Redis for caching.
-- **App platforms** — Supabase, Appwrite, Firebase and AWS Amplify for authentication, file storage and backend services.
+<br>
 
-</details>
+### Web Payments
 
-<details>
-<summary><strong>Cloudflare, CDN and deployment</strong></summary>
+- Razorpay
+- Stripe
+- Payment checkout
+- Payment verification
+- Webhook integration
+- Duplicate payment event handling
 
-| Area | Services and tools |
-| :--- | :--- |
-| Delivery | Cloudflare DNS, CDN, Cache, SSL/TLS, Load Balancing, Argo Smart Routing |
-| Compute | Pages, Workers, Durable Objects, Queues, Workflows |
-| Storage | R2, D1, Workers KV, Hyperdrive |
-| Security | WAF, DDoS Protection, Turnstile, API Shield, Access, Tunnel |
-| Media & analytics | Cloudflare Images, Stream, Web Analytics, Logs |
-| AI | Workers AI, AI Gateway, Vectorize |
-| Deployment | Linux, VPS hosting, Docker, NGINX, Vercel, CI/CD with GitHub Actions |
-| Monitoring | Prometheus, Grafana |
+### Mobile Payments
 
-[Explore the full Cloudflare directory](https://developers.cloudflare.com/directory/)
+- Google Play Billing
+- Apple In-App Purchase (IAP)
+- StoreKit
+- Purchase verification
+- Subscription management
+- Restoring purchases
 
 </details>
 
 ---
 
-**Working on offline sync or real-time apps?** I’d love to hear how you handle reconnects. [Let’s talk on LinkedIn.](https://www.linkedin.com/in/kumail-kmr-/)
+## How I Work With Your Team
+
+| Phase | What You Can Expect |
+| :--- | :--- |
+| Discovery | Understanding your business requirements and users |
+| Planning | Defining technical requirements, milestones and deliverables |
+| Development | Feature implementation and regular progress updates |
+| Testing | Functional testing, debugging and issue resolution |
+| Deployment | Environment configuration and application deployment |
+| Handoff | Source code, documentation and setup instructions |
+| Maintenance | Ongoing improvements and technical support by agreement |
+
+---
+
+## Available For
+
+- Web application development
+- Cross-platform mobile application development
+- MVP development
+- SaaS development
+- Admin dashboards and business portals
+- Backend and API integration
+- Existing application improvements
+- UI and UX implementation
+- Bug fixing and debugging
+- Cloud deployment and maintenance
+- Remote freelance collaboration
+
+---
+
+## Let's Work Together
+
+Whether you're a founder launching your first product, a CTO extending your engineering team or a company improving an existing application, I'm open to discussing your requirements.
+
+**Location:** Kashmir, India  
+**Time Zone:** UTC +5:30  
+**Collaboration:** Remote & International  
+**Availability:** Open to freelance opportunities
+
+<p align="center">
+
+  <a href="https://www.linkedin.com/in/kumail-kmr-/">
+    <strong>LinkedIn</strong>
+  </a>
+  &nbsp; • &nbsp;
+
+  <a href="https://x.com/KumailKmr">
+    <strong>X</strong>
+  </a>
+  &nbsp; • &nbsp;
+
+  <a href="https://www.instagram.com/kumail.kmr/">
+    <strong>Instagram</strong>
+  </a>
+  &nbsp; • &nbsp;
+
+  <a href="https://www.facebook.com/kumail.kmr25">
+    <strong>Facebook</strong>
+  </a>
+
+</p>
+
+---
+
+<p align="center">
+  <strong>Kumail Kmr</strong><br>
+  Full-Stack Web & Mobile Developer<br>
+  Kashmir, India · Working Worldwide
+</p>
